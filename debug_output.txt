@@ -1,0 +1,14 @@
+--- ORDERS ---
+ID: 21 | No: #RM-2025-001 | Type: ready_made | Price: 177000.00 | Status: completed
+ID: 22 | No: #CB-2025-001 | Type: custom | Price: 123000.00 | Status: ready_to_pickup
+ID: 23 | No: #CB-2025-002 | Type: custom | Price: 294000.00 | Status: processing
+ID: 24 | No: #CB-2025-003 | Type: custom | Price: 154000.00 | Status: pending
+
+--- ORDER ITEMS ---
+ID: 21 | OrderID: 21 | Qty: 3 | Price: 59000.00 | Subtotal: 177000
+ID: 22 | OrderID: 22 | Qty: 1 | Price: 123000.00 | Subtotal: 123000
+ID: 23 | OrderID: 23 | Qty: 2 | Price: 147000.00 | Subtotal: 294000
+ID: 24 | OrderID: 24 | Qty: 2 | Price: 77000.00 | Subtotal: 154000
+
+Total Calculated Revenue (SUM items): 748000.00
+Total Order Revenue (SUM orders): 748000.00

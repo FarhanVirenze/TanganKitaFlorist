@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* Moss Green Scale */
+    --color-moss-50: #f6f8f4;
+    --color-moss-100: #e9efe5;
+    --color-moss-200: #dce6d5;
+    --color-moss-300: #c2d4b7;
+    --color-moss-400: #a3bd94;
+    --color-moss-500: #5c7c3f;
+    --color-moss-600: #4a5d3f; /* Primary Strong */
+    --color-moss-700: #3b4b32;
+    --color-moss-800: #313d2a;
+    --color-moss-900: #242f20;
+    --color-moss-950: #1a2217;
+
+    /* Baby Pink Scale */
+    --color-baby-pink-50: #fff5f7;
+    --color-baby-pink-100: #ffe3e9;
+    --color-baby-pink-200: #ffc9d6;
+    --color-baby-pink-300: #f7d1d1; /* Primary Pink */
+    --color-baby-pink-400: #f4aab8;
+    --color-baby-pink-500: #e093a3;
+    --color-baby-pink-600: #c94f6a; /* Darker pink for text contrast if needed on light pink */
+    --color-baby-pink-700: #a83a51;
+    --color-baby-pink-800: #8c3346;
+    --color-baby-pink-900: #752e3d;
+    --color-baby-pink-950: #4a1721;
+}
